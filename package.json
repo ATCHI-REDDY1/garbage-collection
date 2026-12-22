@@ -1,0 +1,21 @@
+{
+  "name": "civic-pulse-ai-grievance-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Based Public Grievance and Civic Issue Reporting System",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "start": "node backend/src/index.js",
+    "dev:server": "node backend/src/index.js",
+    "dev:backend": "node backend/src/index.js",
+    "dev:client": "npm --prefix frontend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:client": "npm --prefix frontend run build",
+    "build": "npm --prefix frontend run build",
+    "test:ai": "python ai_service/classifier.py --test",
+    "migrate:supabase": "node database/migrate-sqlite-to-supabase.js"
+  }
+}

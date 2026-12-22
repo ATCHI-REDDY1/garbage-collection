@@ -1,0 +1,10 @@
+node_modules/
+frontend/dist/
+database/data/
+backend/uploads/
+.env
+__pycache__/
+*.pyc
+*.log
+.brud/
+.vscode/
